@@ -1,0 +1,37 @@
+* {
+    margin: 0%;
+    padding: 0%;
+}
+.container{
+    color: #efe8d9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+    
+    background-color: #522828;
+}
+body {
+    background-color: #191d1e;
+}
+.heading2 {
+    text-decoration: underline;
+    color: #efe8d9;
+    text-align: center;
+    background-color:#884f4f;
+}
+p {
+    color: #ece8e3;
+    text-align: center;
+    background-color: #884f4f;
+}
+.h1 {
+    background-color: #46a6be;
+}
+.deskripsi {
+    background-color: rgb(161, 221, 156);
+    color: #884f4f;
+    text-align: center;
+}
+.deskripsi2 {
+    background-color: #a896e3;
+    text-align: center;
+}
